@@ -84,4 +84,122 @@ int z = x + y;
 
 ## Practice 2
 
-*To be updated.*
+### Topics Covered
+- Variables, Constants, and Data Types
+- Java data types: `int`, `double`, `boolean`, `char`, `String`
+- Data type casting
+- Java as a **strongly typed** language
+- Escape characters (`\n`, `\t`, `\"`, `\\`, etc.)
+- Working with text values (`char` and `String`)
+  - `char` stores a single character.
+  - `String` stores a sequence of characters.
+  - **String objects are immutable** (cannot be modified after creation).
+
+### Type Classification
+
+#### Primitive Types
+- `int`, `double`, `char`, `boolean`
+- Store the actual value.
+- Built into Java.
+
+#### Object Types
+- `String`, `Scanner`, `ArrayList`, custom classes
+- Store a reference to an object.
+- Created from classes.
+- Can have methods and fields.
+- Can be `null`.
+
+### Using JShell
+- Practiced arithmetic expressions, `final` variables, and boolean values.
+- Learned that JShell is more flexible than normal Java source files.
+- Used `{}` to make JShell behave more like standard Java blocks.
+
+---
+
+## Practice 3
+
+### String Practice in JShell
+- Practiced creating and manipulating `String` objects.
+- Explored common `String` methods:
+  - `toUpperCase()`
+  - `toLowerCase()`
+  - `length()`
+  - `charAt()`
+  - `substring()`
+- Practiced escape characters:
+  - `\n` (new line)
+  - `\t` (tab)
+  - `\"` (double quote)
+  - `\\` (backslash)
+- Reinforced that **String objects are immutable**.
+
+---
+
+## Practice 4
+
+### Arrays
+- Declared arrays using the `new` keyword.
+- Initialized arrays with specific values.
+- Accessed array elements using indexes.
+- Learned about `ArrayIndexOutOfBoundsException`.
+- Used JShell to practice array operations.
+
+---
+
+## Practice 5
+
+### Flow Control
+- Practiced `if`/`else` statements.
+- Used `while`, `do-while`, and `for` loops.
+- Learned loop control statements: `break` and `continue`.
+- Explored `switch` statements:
+  - Traditional syntax: `case value:`
+  - Enhanced syntax: `case value ->`
+- Learned that `switch` expressions can assign values to variables.
+- Used JShell to practice flow control constructs.
+
+---
+
+## Practice 6
+
+### Methods, Classes, and Objects
+- Learned how to define and call methods.
+- Created classes and objects.
+- Understood the relationship between classes and objects.
+- Used JShell to practice methods, classes, and objects.
+
+---
+
+## Practice 7
+
+### Classes and Objects
+- Learned Java naming conventions for classes and objects.
+- Created objects using the `new` keyword.
+- Learned about the default constructor and object initialization.
+- Accessed class fields and methods using the dot (`.`) operator.
+- Understood the `null` reference.
+- Used getters and setters to access private attributes (encapsulation).
+- Avoided variable shadowing using the `this` keyword.
+- Overloaded methods (same method name, different parameters).
+- Used VScode instead of Jshell in this practice.
+
+---
+
+## Practice 8
+- Design Encapsulation and Constructors
+- Java code Aggregations
+
+
+## Practice 9
+- Use Class Context
+- Using Class methods and variables
+
+## Practice 10
+- java Inheritance
+- Extend the object class
+- Reusing code through inheritance
+
+## Practice 11
+- Error Handling
+- Handle Exceptions
+- Throw Exceptions
